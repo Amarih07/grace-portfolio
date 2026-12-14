@@ -34,7 +34,7 @@ function App() {
 
       <section className="hero" id="home">
         <div className="socials">
-          <a href="https://github.com" target="_blank"><span>GH</span></a>
+          <a href="https://github.com/amarih07" target="_blank"><span>GH</span></a>
           <a href="https://www.linkedin.com/in/grace-james-238248213" target="_blank"><span>in</span></a>
           <a href="https://twitter.com" target="_blank"><span>TW</span></a>
         </div>
